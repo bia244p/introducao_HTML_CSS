@@ -1,0 +1,53 @@
+/* seletor global o * indica algo global*/
+*{
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0; /* espaco interno*/
+  padding: 0; /*espaco interno*/
+ }
+
+ #cabecalho{
+    background-color: rgb(128, 191, 255);
+    display: flex; /* ativo o flexbox para poder alinhar os meus elementos filhos*/
+    justify-content: space-between ; /*alinha os filhos no sentido contrario do flex*/
+    align-items: center; /*alinhar sentido contrario do flex*/
+ }
+
+ #cabecalho > img{
+    width: 60px; /*largura*/
+    height: 60px; /*altura*/
+ }
+
+ #cabecalho > nav{
+    display: flex;
+    gap: 10px; /*espaco entre os elementos*/
+ }
+
+ #cabecalho > nav > a{
+    color: black;
+    text-decoration: none; /* a decoracao do texto, neste caso, o link*/
+    font-size: 14px;
+ }
+
+
+ 
+ #produtos {
+    background-color: rgb(128, 200, 255);
+     height: 300px;
+     
+ }
+ #card-produto {
+   display: flex;
+    flex-direction: column;
+
+ }
+  
+ #card-produto img{
+   width: 150px;
+   height: 150px;
+
+ }
+
+ #card-produtos h3{
+ background-color: black;
+   height: 100px;
+ }
