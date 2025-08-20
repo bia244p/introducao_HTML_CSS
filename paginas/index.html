@@ -9,11 +9,11 @@
 
     <title>introducao ao HTML</title>
 
-    <link rel="shortcut icon" href="e289ec16689f455fe1a05a2d4850a178.webp" type="image/x-icon">
+    <link rel="shortcut icon" href="../arquivos/logo.webp" type="image/x-icon">
 
     <!--atribui rel que indica a relação-->
     <!-- atribui href a referencia, ou seja, a localização-->
-    <link rel="stylesheet" href="./style.css"><!-- linkando o css de forman extrema-->
+    <link rel="stylesheet" href="../estilizacoes/style.css"><!-- linkando o css de forman extrema-->
 
 
     <!--limpando de forma interna ou incorporado-->
@@ -28,13 +28,13 @@
 
 
     <header id="cabecalho">
-        <img  id="logo" src="./logo.webp" alt="aparelho eletronico Alexia echo da amazan" >
+        <img  id="logo" src="../arquivos/alexia 1.jpg" alt="aparelho eletronico Alexia echo da amazan" >
 
         <nav>
 
             <a href="http://www.youtube.com/watch?v=BEyozNSo8Uw">sobre Alexia</a>
             <a href="index.html">inicial</a>
-            <a href="pdf.pdf.pdf" dowloand>saiba mais</a>
+            <a href="../arquivos/pdf.pdf.pdf" dowloand>saiba mais</a>
 
         </nav>
 
@@ -45,36 +45,61 @@
         <!-- Seção modelos da alexia-->
         <section id="produtos">
             <h2>modelos da Alexia</h2>
-            <!--card produto-->
-            <div id="card-produto">
+
+ 
+            <div id="container-flex-produtos">
+                <!--card produto-->
+               <article class="card-produto">
                 
-                <img src="./alexia 1.jpg" alt=" modelo 1 da Alexia">
-                <h3>Echo pop</h3>
-                <span>340,00</span>
+                  <img src="../arquivos/alexa 3.webp" alt="modelo 1 da Alexia">
+
+                   <h3>Echo pop</h3>
+                   <span>340,00</span>
+               </article>
+                <!--card produto-->
+
+               <article class="card-produto">
+                
+                  <img src="../arquivos/alexa 3.webp" modelo 1 da Alexia>
+
+                   <h3>Echo pop</h3>
+                   <span>340,00</span>
+               </article>
+
+                <!--card produto-->
+               <article class="card-produto">
+                
+                  <img src="../arquivos/alexa 3.webp" modelo 1 da Alexia>
+
+                   <h3>Echo pop</h3>
+                   <span>340,00</span>
+               </article>
+
 
             </div>
+           
+
         </section>
 
-        <section>
+        <section id="container-flex-suporte">
 
             <h2>suporte ao cliente</h2>
-            <!--form=formulario,suporte-->
             <form>
 
                 <label for="">Nome completo:</label>
-                <input type="text" placeholder="Digite seu nome completo" id="campo nome completo">
+                <input class="form_campos_input" type="text" placeholder="Digite seu nome completo" id="campo nome completo">
 
-                <br /> <!---quebra linha-->
+                 <!---quebra linha-->
 
                 <label for="">E-mail</label>
-                <input type="text" placeholder="e-mail" id="e-mail">
+                <input class="form_campos_input" type="email" placeholder="e-mail" id="e-mail">
 
-                <br />
+                
 
                 <label for="">uploand</label>
-                <input type="file">
+                <input class="form_campos_input" type="file">
 
-                <br />
+                
 
                 <label for="">Estado:</label>
                 <select name="" id="">
@@ -86,36 +111,32 @@
                     <option value="MG"> MG</option>
                 </select>
 
-                <br />
+                
 
-                <input type="checkbox" name="" id="">
+                <input class="form_campos_input" type="checkbox" name="" id="">
                 <label for="">Li e concordo com os termos</label>
 
-                <br />
-
+               
                 <label for="">Sexo:</label>
 
                 <br/>
 
                 <label for="">Feminino</label>
-                <input type="radio" name="opcao-genero" id="" valeu="Femenino">
+                <input class="form_campos_input" type="radio" name="opcao-genero" id="" valeu="Femenino">
 
-                <label for="">mascolino</label>
-                <input type="radio" name="opcao-genero" id="" valeu="Masculino">
+                <label for="">masculino</label>
+                <input class="form_campos_input" type="radio" name="opcao-genero" id="" valeu="Masculino">
 
-                <br />
-                <!--Atribuio required torna o campo obrigatório-->
+                               <!--Atribuio required torna o campo obrigatório-->
 
                 <label for="">Descrição</label>
-                <textarea name="" id=""required></textarea>
+                <textarea name="" id="" required></textarea>
 
-                 <br />
-
+                
                  <button type="submit">enviar</button>
                  <button type="reset">limpar</button>
 
-                <br />
-
+               
             </form>
 
         </section>

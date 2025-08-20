@@ -1,0 +1,99 @@
+/* seletor global o * indica algo global*//* Seletor global - * indica todos elementos do html */
+* {
+   font-family: 'Segoe UI', sans-serif;
+   margin: 0; /*Espaço externo*/
+   padding: 0; /*Espaço interno*/
+   
+   box-sizing: border-box; /*inclui espaços (interno e externo) e bordasno tamanhodo elemento*/
+}
+
+#cabecalho{
+   background-color: #a0c4e4;
+   display: flex; /*ativo o flexbox para poder alinhar os meus elementos filhos*/
+   justify-content: space-between; /*alinha os filhos no sentindo do flex*/
+   align-items: center; /*alinha os filhos no sentindo contrario do flex*/
+}
+
+h1{
+   position: absolute;
+   opacity: 0; /*tornar visivel*/
+}
+
+
+#cabecalho > img{
+   width: 40px; /*largura*/
+   height: 40px; /*altura*/
+}
+
+#cabecalho > nav{
+   display: flex;
+   /* flex-direction: column; */
+   /* align-items: center; */
+   gap: 10px; /*espaço entre os elementos*/
+}
+
+#cabecalho > nav > a{
+   color: #000;
+   text-decoration: none; /*a decoração do texto, neste caso, o link*/
+   font-size: 16px; /*tamanho da fonte*/
+}
+
+
+/* SEÇAO PRODUTOS */
+
+#container-flex-produtos{
+  /* background-color: #8ec1ff;*/
+   display: flex; /*ativa o flexbox*/
+   align-items: center;
+   justify-content: center;
+  /* gap: ; /*espaço na linha e coluna*/
+  column-gap: 10px; 
+  row-gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-produto {
+  /* background-color: #71c4ff;*/
+   width: 200px;
+   height: 280px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   padding: 10px;
+   border: 1px solid #1d6488;  /*atribui borda ao elemento*/
+   border-radius: 10px; /**/
+}
+.card-produto > img{
+    width: 100%;
+   height: 175px; 
+   object-fit: cover;
+   object-position: top;
+
+}
+#container-flex-suporte{
+/*background-color: rgb(5, 137, 93);*/
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
+padding: 25px 0;
+
+}
+form{
+   background-color: rgb(177, 219, 255);
+   width: 50%;
+   height: 1000px;
+   border-radius: 10px;
+   padding: 10px;
+   display: flex;
+   flex-direction: column; 
+
+}
+
+.form_campos_input{
+   height: 35px;
+   border: 1px solid rgb(239, 100, 0);
+   border-radius: 10px;
+   padding: 10px;
+}
+
